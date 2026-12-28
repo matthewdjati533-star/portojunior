@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+                        <html lang="en" class="scroll-smooth">
+                        <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+                            <!-- Kompatibilitas IE/Edge -->
+                            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+                            <!-- Warna Tema Browser Mobile -->
+                            <meta name="theme-color" content="#64748b">
+                            
+                            <!-- 1. SEO & SOCIAL PREVIEW TAGS (Agar link cantik saat dishare di WA/LinkedIn) -->
+                            <title>John Edwind Junior - Bridging Creative Vision and Commercial Growth</title>
+                            <meta name="description" content="Executing data-driven marketing strategies and high-impact productions that elevate brand identities and audience engagement.">
+                            
+                            <!-- Open Graph / Facebook / WhatsApp -->
+                            <meta property="og:type" content="website">
+                            <meta property="og:url" content="#">
+                            <meta property="og:title" content="John Edwind Junior - Interactive Portfolio">
+                            <meta property="og:description" content="Executing data-driven marketing strategies and high-impact productions that elevate brand identities and audience engagement.">
+                            
+
+                            <!-- Twitter -->
+                            <meta property="twitter:card" content="summary_large_image">
+                            <meta property="twitter:title" content="John Edwind Junior - Portfolio">
+                            <meta property="twitter:description" content="Executing data-driven marketing strategies and high-impact productions that elevate brand identities and audience engagement.">
+                            
+                            
+                            <!-- 2. DYNAMIC FAVICON (Ikon Tab Browser) -->
+                            <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+
+                            <!-- CDN Libraries -->
+                            <script src="https://cdn.tailwindcss.com"></script>
+                            <script src="https://unpkg.com/lucide@latest"></script>
+                            <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+                            <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+                            <style>
+                                
+                        :root { 
+                                --primary: #64748b; 
+                                --theme-color: #64748b;
+                                --glass: rgba(255, 255, 255, 0.7);
+                                --glass-border: rgba(255, 255, 255, 0.5);
+                        }
+                        html { 
+                            scroll-behavior: smooth; 
+                            -webkit-text-size-adjust: 100%; 
+                            font-size: 16px; /* Base size */
+                        }
+                        body { 
+                            font-family: 'Inter', sans-serif; 
+                            color: #1e293b; 
+                            width: 100%; 
+                            overflow-x: clip; 
+                            -webkit-font-smoothing: antialiased;
+                            text-rendering: optimizeLegibility;
+                            background-color: #f8fafc;
+                        }
+
+                        /* WORLD CLASS: Fluid Typography (Membesar/mengecil mulus sesuai layar) */
+                        h1 { font-size: clamp(2.5rem, 5vw + 1rem, 6rem) !important; letter-spacing: -0.04em !important; line-height: 1.1 !important; }
+                        h2 { font-size: clamp(2rem, 4vw + 1rem, 4.5rem) !important; letter-spacing: -0.03em !important; }
+                        h3 { font-size: clamp(1.5rem, 3vw + 0.5rem, 3rem) !important; }
+                        p.lead { font-size: clamp(1rem, 1.5vw, 1.25rem) !important; line-height: 1.6 !important; }
+
+                        /* Grain Texture Overlay (Noise halus untuk kesan premium) */
+                        body::after {
+                            content: ""; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+                            background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+                            opacity: 0.04; pointer-events: none; z-index: 9999; mix-blend-mode: overlay;
+                        }
+
+                        /* Custom Scrollbar Minimalis */
+                        ::-webkit-scrollbar { width: 8px; }
+                        ::-webkit-scrollbar-track { background: transparent; }
+                        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; border: 2px solid transparent; background-clip: content-box; }
+                        ::-webkit-scrollbar-thumb:hover { background: var(--primary); border: 2px solid transparent; background-clip: content-box; }
+                        
+                        .bg-clip-text { -webkit-background-clip: text; background-clip: text; }
+                        .hide-scroll::-webkit-scrollbar { display: none; }
+                        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+                        ::selection { background-color: var(--primary); color: white; }
+
+                        /* Animasi Reveal Halus (Cubic Bezier) */
+                        [data-aos] { transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important; transition-duration: 1000ms !important; }
+                    
+                                
+                            .nav-link:hover { color: var(--primary); }
+                            .backdrop-blur-md { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+                            .broken-card {
+                                border: 3px solid #000;
+                                box-shadow: 12px 12px 0px #000;
+                                transition: all 0.2s contrast(1.1);
+                            }
+                            .broken-card:hover {
+                                transform: translate(-4px, -4px);
+                                box-shadow: 16px 16px 0px var(--primary);
+                            }
+                            /* Typography Broken Grid harus lebih 'Loud' */
+                            .huge-text {
+                                -webkit-text-stroke: 1.5px #000;
+                                color: transparent;
+                            }
+                            .huge-text:hover {
+                                color: #000;
+                            }
+                        
+                            </style>
+                        </head>
+                        
+                        <body class="bg-slate-50 font-sans selection:bg-[${primaryColorHex}] selection:text-white" id="home">
+
+                            
+                    <style>
+                        /* 1. Floating Animation (Naik Turun) */
+                        @keyframes float-y {
+                            0%, 100% { transform: translateY(0px); }
+                            50% { transform: translateY(-20px); }
+                        }
+                        .animate-float {
+                            animation: float-y 6s ease-in-out infinite;
+                        }
+
+                        /* 2. Blob Morphing Animation (Bentuk Berubah) */
+                        @keyframes blob-anim {
+                            0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+                            50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+                            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+                        }
+                        .animate-blob-dynamic {
+                            animation: blob-anim 8s ease-in-out infinite; 
+                            /* Penting: transition border-radius agar halus */
+                            transition: border-radius 1s ease-in-out;
+                        }
+
+                        /* 3. Dynamic Gradient Background (Untuk Header Experience) */
+                        @keyframes gradient-xy {
+                            0% { background-position: 0% 50%; }
+                            50% { background-position: 100% 50%; }
+                            100% { background-position: 0% 50%; }
+                        }
+                        .animate-gradient-header {
+                            background: linear-gradient(-45deg, #64748b, #a855f7, #3b82f6, #64748b);
+                            background-size: 300% 300%;
+                            animation: gradient-xy 8s ease infinite;
+                        }
+                    </style>
+                            
+                    <style>
+                        @keyframes float-y { 0%, 100% { transform: translateY(0px) rotate(-1deg); } 50% { transform: translateY(-15px) rotate(1deg); } }
+                        .animate-float-broken { animation: float-y 6s ease-in-out infinite; }
+                    </style>
+                            
+                            
+                        
+                    <style>
+                        /* Desktop Underline Effect */
+                        .nav-link { position: relative; display: inline-block; transition: color 0.3s ease; }
+                        
+                        /* GABUNGKAN :hover DAN .active AGAR PERILAKUNYA SAMA */
+                        .nav-link:hover, .nav-link.active { color: #64748b !important; }
+                        
+                        .nav-link::after {
+                            content: ''; position: absolute; width: 0; height: 2px; 
+                            bottom: -2px; left: 0; background-color: #64748b; 
+                            transition: width 0.3s ease;
+                        }
+                        
+                        /* Trigger underline saat hover ATAU saat punya class active */
+                        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+                        /* Mobile Visual Effect */
+                        .mobile-link { 
+                            position: relative; display: block; width: fit-content; margin: 0 auto;
+                            transition: color 0.3s ease; 
+                        }
+                        .mobile-link:hover, .mobile-link.active { color: #64748b !important; }
+                        
+                        .mobile-link::after {
+                            content: ''; position: absolute; width: 0; height: 2px; 
+                            bottom: 0; left: 0; background-color: #64748b; 
+                            transition: width 0.3s ease;
+                        }
+                        .mobile-link:hover::after, .mobile-link.active::after { width: 100%; }
+
+                        /* Mobile Menu Container Transition */
+                        #mobile-menu { 
+                            max-height: 0; opacity: 0; overflow: hidden; 
+                            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+                        }
+                        #mobile-menu.open { max-height: 100vh; opacity: 1; padding-bottom: 2rem; }
+
+                        /* Hamburger Animation */
+                        .mobile-btn path {
+                            transition: stroke-dasharray 0.4s, stroke-dashoffset 0.4s;
+                            stroke: #64748b; stroke-width: 5; stroke-linecap: round; fill: none !important;
+                        }
+                        .mobile-btn .line-1 { stroke-dasharray: 60 207; stroke-width: 6; }
+                        .mobile-btn .line-2 { stroke-dasharray: 60 60; stroke-width: 6; }
+                        .mobile-btn .line-3 { stroke-dasharray: 60 207; stroke-width: 6; }
+                        .mobile-btn.open .line-1 { stroke-dasharray: 90 207; stroke-dashoffset: -134; }
+                        .mobile-btn.open .line-2 { stroke-dasharray: 1 60; stroke-dashoffset: -30; }
+                        .mobile-btn.open .line-3 { stroke-dasharray: 90 207; stroke-dashoffset: -134; }
+                    </style>
+                        <nav class="fixed top-2 md:top-6 left-0 w-full z-[100] px-4 md:px-6 pointer-events-none">
+                            <div class="container mx-auto max-w-7xl flex justify-between items-start">
+                                <a href="#" class="group pointer-events-auto bg-white border-2 border-black shadow-[4px_4px_0px_#000] px-4 py-3 font-black text-xl md:text-2xl uppercase hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-none transition-all flex items-center gap-0 overflow-hidden">
+                                    <span>JEJ</span>
+                                    <span class="max-w-0 opacity-0 group-hover:max-w-[300px] group-hover:opacity-100 group-hover:ml-3 transition-all duration-500 ease-in-out whitespace-nowrap text-sm bg-[#64748b] text-white px-0 group-hover:px-2 py-1">
+                                        John Edwind Junior
+                                    </span>
+                                </a>
+                                
+                                <div class="pointer-events-auto hidden md:flex items-center gap-8 bg-white border-2 border-black shadow-[4px_4px_0px_#000] px-8 py-4">
+                                    
+                        <a href="#" class="nav-link font-bold text-sm uppercase tracking-wide hover:text-[#64748b] transition-colors text-sm font-bold uppercase tracking-wide text-slate-700">Home</a>
+                        <a href="#about" class="nav-link font-bold text-sm uppercase tracking-wide hover:text-[#64748b] transition-colors text-sm font-bold uppercase tracking-wide text-slate-700">About</a>
+                        <a href="#experience" class="nav-link font-bold text-sm uppercase tracking-wide hover:text-[#64748b] transition-colors text-sm font-bold uppercase tracking-wide text-slate-700">Experience</a>
+                        
+                        
+                        
+                        <a href="#projects" class="nav-link font-bold text-sm uppercase tracking-wide hover:text-[#64748b] transition-colors text-sm font-bold uppercase tracking-wide text-slate-700">Projects</a>
+                        <a href="#skills" class="nav-link font-bold text-sm uppercase tracking-wide hover:text-[#64748b] transition-colors text-sm font-bold uppercase tracking-wide text-slate-700">Skills</a>
+                    
+                                </div>
+
+                                <div class="flex gap-3 pointer-events-auto">
+                                    <a href="#contact" class="hidden md:block bg-[#64748b] border-2 border-black shadow-[4px_4px_0px_#000] text-white px-6 py-3 font-bold uppercase hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] transition-all">
+                                        Let's Collaborate!?
+                                    </a>
+                                    <button class="md:hidden mobile-btn bg-white border-2 border-black shadow-[4px_4px_0px_#000] w-12 h-12 flex items-center justify-center p-0" onclick="toggleMobileMenu()">
+                                        
+                        <svg viewBox="0 0 100 100" width="32" class="pointer-events-none">
+                            <path class="line line-1" d="M 20,29.000046 H 80.000231 C 80.000231,29.000046 94.498839,28.817352 94.532987,66.711331 94.543142,77.980673 90.966081,81.670246 85.259173,81.668997 79.552261,81.667751 75.000211,74.999942 75.000211,74.999942 L 25.000021,25.000058" />
+                            <path class="line line-2" d="M 20,50 H 80" />
+                            <path class="line line-3" d="M 20,70.999954 H 80.000231 C 80.000231,70.999954 94.498839,71.182648 94.532987,33.288669 94.543142,22.019327 90.966081,18.329754 85.259173,18.331003 79.552261,18.332249 75.000211,25.000058 75.000211,25.000058 L 25.000021,74.999942" />
+                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="mobile-menu" class="pointer-events-auto bg-white border-2 border-black shadow-[8px_8px_0px_#000] mt-4 mx-4 md:mx-6 max-w-sm ml-auto relative z-50">
+                                <div class="p-6 flex flex-col gap-4 font-black uppercase text-center text-slate-900">
+                                    
+                        <div class="flex flex-col gap-2 items-center justify-center pt-2">
+                            <a href="#" class="mobile-link py-1 text-sm font-bold uppercase tracking-widest text-slate-600">Home</a>
+                            <a href="#about" class="mobile-link py-1 text-sm font-bold uppercase tracking-widest text-slate-600">About</a>
+                            <a href="#experience" class="mobile-link py-1 text-sm font-bold uppercase tracking-widest text-slate-600">Experience</a>
+                            
+                            <!-- LOGIKA BARU MOBILE -->
+                            
+                            
+                            <a href="#projects" class="mobile-link py-1 text-sm font-bold uppercase tracking-widest text-slate-600">Projects</a>
+                            <a href="#skills" class="mobile-link py-1 text-sm font-bold uppercase tracking-widest text-slate-600">Skills</a>
+                            
+                            <div class="pt-3 mt-1 w-full max-w-[200px]">
+                                <a href="#contact" class="block w-full py-2 text-center rounded bg-[#64748b] border-2 border-black shadow-[4px_4px_0px_#000] text-white text-xs font-bold uppercase tracking-wider shadow-md hover:brightness-110">
+                                    Let's Collaborate
+                                </a>
+                            </div>
+                        </div>
+                     
+                                </div>
+                            </div>
+                        </nav>  
+
+                            
+                                <section class="min-h-[95vh] relative flex items-start px-4 md:px-6 py-12 md:py-20 bg-white">
+                                    
+                                    <!-- Background Elements (Tetap hidden di wrapper terpisah) -->
+                                    <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+                                        <div class="absolute top-[-10%] right-[-5%] w-[60vw] h-[60vw] rounded-full bg-[#64748b]/5 blur-3xl mix-blend-multiply"></div>
+                                        <div class="absolute bottom-[10%] left-[-10%] w-[40vw] h-[40vw] rounded-full bg-purple-100/50 blur-3xl mix-blend-multiply"></div>
+                                    </div>
+
+                                    <div class="container mx-auto max-w-7xl relative z-10">
+                                        <div class="grid grid-cols-1 md:grid-cols-12 gap-y-12 md:gap-12 items-start">
+                                            <!-- Text Column -->
+                                            <div class="md:col-span-7 order-2 md:order-1 pt-4 md:pt-8" data-aos="fade-right">
+                                                <div class="inline-block px-4 py-2 bg-black text-white text-xs font-bold tracking-[0.2em] uppercase mb-6 transform -rotate-1 shadow-[4px_4px_0px_rgba(200,200,200,1)]">
+                                                    Available for Hire
+                                                </div>
+                                                
+                                                <h1 class="text-6xl md:text-8xl font-black text-slate-900 mb-6 leading-[0.9] tracking-tighter">
+                                                    Bridging Creative Vision and Commercial Growth
+                                                </h1>
+                                                <div class="relative max-w-xl mb-10 ml-2 md:ml-8">
+                                                    <div class="absolute inset-0 bg-[#64748b]/10 transform translate-x-4 translate-y-4 -z-10" style="background-color: #64748b20;"></div>
+                                                    <div class="bg-white border-l-8 border-[#64748b] p-6 shadow-lg" style="border-color: #64748b;">
+                                                        <p class="text-xl font-medium text-slate-700 leading-relaxed">
+                                                            Executing data-driven marketing strategies and high-impact productions that elevate brand identities and audience engagement.
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <div class="flex flex-wrap gap-4 mb-12">
+                                                    
+                        
+                        <a href="mailto:johnedwind.jr@gmail.com" class="flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all duration-300 transform hover:-translate-y-1 shadow-sm hover:shadow-lg border rounded-md border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0px_rgba(0,0,0,1)] bg-red-50 text-red-600 border-red-100 hover:bg-red-600 hover:text-white hover:border-red-600">
+                            <i data-lucide="mail" class="w-4 h-4"></i> <span>Email Me</span>
+                        </a>
+                        
+                        
+                        <a href="https://wa.me/6282165736253" target="_blank" class="flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all duration-300 transform hover:-translate-y-1 shadow-sm hover:shadow-lg border rounded-md border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0px_rgba(0,0,0,1)] bg-emerald-50 text-emerald-600 border-emerald-100 hover:bg-[#25D366] hover:text-white hover:border-[#25D366]">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> <span>WhatsApp</span>
+                        </a>
+
+                        
+
+                        
+                    
+                                                </div>
+                                                
+                                                <div class="border-t-2 border-slate-100 pt-8 flex flex-wrap gap-8 md:gap-16">
+                                                    
+                                <div>
+                                    <div class="text-3xl font-black text-slate-900">3.71/4.00</div>
+                                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mt-1">GPA</div>
+                                </div>
+                                <div>
+                                    <div class="text-3xl font-black text-slate-900">20 Members</div>
+                                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mt-1">TEAM LEAD</div>
+                                </div>
+                                <div>
+                                    <div class="text-3xl font-black text-slate-900">Full-Cycle</div>
+                                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mt-1">PROJECTS</div>
+                                </div>
+                                <div>
+                                    <div class="text-3xl font-black text-slate-900">Industry-Tier</div>
+                                    <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mt-1">PARTNERSHIP</div>
+                                </div>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Image Column (Sticky) -->
+                                            
+                                        </div>
+                                    </div>
+                                </section>
+                                
+                                <!-- About Section (Brutalist Text) -->
+                                <section id="about" class="py-24 bg-slate-900 text-white relative overflow-hidden">
+                                    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[#64748b] to-purple-500"></div>
+                                    <div class="container mx-auto px-6 max-w-5xl text-center relative z-10">
+                                        <i data-lucide="quote" class="w-16 h-16 text-[#64748b] mx-auto mb-8 opacity-50" style="color: #64748b;"></i>
+                                        <p class="text-2xl md:text-4xl font-bold leading-tight tracking-tight">
+                                            "I am a Communication Science graduate specializing in Advertising with a 3.71 GPA. I combine expertise in digital marketing, TVC production, and cross-functional leadership to craft compelling brand narratives and drive measurable results."
+                                        </p>
+                                    </div>
+                                </section>
+                            
+                            
+                            <section id="experience" class="py-32 px-6 bg-slate-50 relative overflow-hidden">
+                                <div class="container mx-auto max-w-6xl relative z-10">
+                                    <div class="mb-20 text-center">
+                                        <h2 class="text-5xl font-black text-slate-900 tracking-tighter mb-4 uppercase">Experience<span class="text-[#64748b]">.</span></h2>
+                                        <div class="w-24 h-2 bg-slate-900 mx-auto"></div>
+                                    </div>
+                                    <div class="relative">
+                                        <!-- Garis Vertikal Tengah (Hanya Desktop) -->
+                                        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-slate-300 transform -translate-x-1/2 z-0" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                        
+                                    <div class="relative mb-16 md:mb-24 group w-full flex flex-col md:flex-row items-center  gap-8" data-aos="fade-up">
+                                        <div class="w-full md:w-5/12 text-center md:text-right relative z-10">
+                                            <div class="inline-block px-3 py-1 rounded border-2 border-slate-900 bg-white font-mono text-xs font-bold text-slate-900 mb-3 shadow-[4px_4px_0px_rgba(0,0,0,0.2)] transform group-hover:-translate-y-1 transition-transform">
+                                                Sep 2025 - Dec 2025
+                                            </div>
+                                            <h3 class="text-2xl font-black text-slate-900 uppercase leading-none mb-2 group-hover:text-[#64748b] transition-colors" style="color: inherit;">Assistant Lecturer – TVC & Film Production</h3>
+                                            <div class="text-sm font-bold uppercase tracking-widest text-slate-500">UKSW</div>
+                                        </div>
+                                        <div class="hidden md:flex w-2/12 justify-center relative h-full min-h-[100px]">
+                                            <div class="absolute top-0 bottom-0 w-px bg-slate-300" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                            <div class="relative z-10 w-12 h-12 bg-white border-4 border-slate-900 flex items-center justify-center transform rotate-45 group-hover:rotate-0 transition-transform duration-500 shadow-lg">
+                                                <div class="w-4 h-4 bg-[#64748b]" style="background-color: #64748b;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="w-full md:w-5/12">
+                                            <div class="relative p-6 bg-white border-2 border-slate-900 shadow-[8px_8px_0px_rgba(0,0,0,0.1)] group-hover:shadow-[12px_12px_0px_#64748b40] transition-all duration-300 transform md:origin-left md:hover:rotate-1">
+                                                <div class="absolute top-0 left-0 right-0 h-2 bg-[#64748b]" style="background-image: background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgICAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiM2NDc0OGIiIC8+CiAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSI3MCUiIGN5PSI0MiUiIHI9IjQwIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiAvPgogICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzUlIiBjeT0iMzMlIiByPSIxMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiAvPgogICAgICAgICAgICAgICAgPHBhdGggZD0iTTAgMTAwIEwxMDAgMCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMiIgLz4KICAgICAgICAgICAgPC9zdmc+'); background-size: cover; filter: hue-rotate(0deg);; height: 8px;"></div>
+                                                <p class="text-slate-700 font-medium leading-relaxed mt-2">"Facilitated technical training, managed production budgets, and directed student evaluations across TVC and film production courses."</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="relative mb-16 md:mb-24 group w-full flex flex-col md:flex-row items-center md:flex-row-reverse gap-8" data-aos="fade-up">
+                                        <div class="w-full md:w-5/12 text-center md:text-left relative z-10">
+                                            <div class="inline-block px-3 py-1 rounded border-2 border-slate-900 bg-white font-mono text-xs font-bold text-slate-900 mb-3 shadow-[4px_4px_0px_rgba(0,0,0,0.2)] transform group-hover:-translate-y-1 transition-transform">
+                                                Jan 2025 - Mar 2025
+                                            </div>
+                                            <h3 class="text-2xl font-black text-slate-900 uppercase leading-none mb-2 group-hover:text-[#64748b] transition-colors" style="color: inherit;">Digital Marketing Intern</h3>
+                                            <div class="text-sm font-bold uppercase tracking-widest text-slate-500">PT. Trans Berjaya Khatulistiwa</div>
+                                        </div>
+                                        <div class="hidden md:flex w-2/12 justify-center relative h-full min-h-[100px]">
+                                            <div class="absolute top-0 bottom-0 w-px bg-slate-300" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                            <div class="relative z-10 w-12 h-12 bg-white border-4 border-slate-900 flex items-center justify-center transform rotate-45 group-hover:rotate-0 transition-transform duration-500 shadow-lg">
+                                                <div class="w-4 h-4 bg-[#64748b]" style="background-color: #64748b;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="w-full md:w-5/12">
+                                            <div class="relative p-6 bg-white border-2 border-slate-900 shadow-[8px_8px_0px_rgba(0,0,0,0.1)] group-hover:shadow-[12px_12px_0px_#64748b40] transition-all duration-300 transform md:origin-right md:hover:-rotate-1">
+                                                <div class="absolute top-0 left-0 right-0 h-2 bg-[#64748b]" style="background-image: background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgICAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiM2NDc0OGIiIC8+CiAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSI3MiUiIGN5PSI1NiUiIHI9IjQyIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiAvPgogICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzklIiBjeT0iODQlIiByPSIzMiIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiAvPgogICAgICAgICAgICAgICAgPHBhdGggZD0iTTAgMTAwIEwxMDAgMCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMiIgLz4KICAgICAgICAgICAgPC9zdmc+'); background-size: cover; filter: hue-rotate(-82deg);; height: 8px;"></div>
+                                                <p class="text-slate-700 font-medium leading-relaxed mt-2">"Engineered comprehensive brand identities and executed high-engagement multimedia content strategies to optimize digital growth."</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="relative mb-16 md:mb-24 group w-full flex flex-col md:flex-row items-center  gap-8" data-aos="fade-up">
+                                        <div class="w-full md:w-5/12 text-center md:text-right relative z-10">
+                                            <div class="inline-block px-3 py-1 rounded border-2 border-slate-900 bg-white font-mono text-xs font-bold text-slate-900 mb-3 shadow-[4px_4px_0px_rgba(0,0,0,0.2)] transform group-hover:-translate-y-1 transition-transform">
+                                                2023 - 2025
+                                            </div>
+                                            <h3 class="text-2xl font-black text-slate-900 uppercase leading-none mb-2 group-hover:text-[#64748b] transition-colors" style="color: inherit;">Head of Publication & Documentation</h3>
+                                            <div class="text-sm font-bold uppercase tracking-widest text-slate-500">Voice of SWCU & PCM Jateng</div>
+                                        </div>
+                                        <div class="hidden md:flex w-2/12 justify-center relative h-full min-h-[100px]">
+                                            <div class="absolute top-0 bottom-0 w-px bg-slate-300" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                            <div class="relative z-10 w-12 h-12 bg-white border-4 border-slate-900 flex items-center justify-center transform rotate-45 group-hover:rotate-0 transition-transform duration-500 shadow-lg">
+                                                <div class="w-4 h-4 bg-[#64748b]" style="background-color: #64748b;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="w-full md:w-5/12">
+                                            <div class="relative p-6 bg-white border-2 border-slate-900 shadow-[8px_8px_0px_rgba(0,0,0,0.1)] group-hover:shadow-[12px_12px_0px_#64748b40] transition-all duration-300 transform md:origin-left md:hover:rotate-1">
+                                                <div class="absolute top-0 left-0 right-0 h-2 bg-[#64748b]" style="background-image: background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgICAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiM2NDc0OGIiIC8+CiAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSI4NCUiIGN5PSIyOCUiIHI9IjU0IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiAvPgogICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iNTclIiBjeT0iMTUlIiByPSIzNCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiAvPgogICAgICAgICAgICAgICAgPHBhdGggZD0iTTAgMTAwIEwxMDAgMCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMiIgLz4KICAgICAgICAgICAgPC9zdmc+'); background-size: cover; filter: hue-rotate(-6deg);; height: 8px;"></div>
+                                                <p class="text-slate-700 font-medium leading-relaxed mt-2">"Spearheaded brand identity and content strategies to drive measurable increases in audience reach and digital engagement."</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="relative mb-16 md:mb-24 group w-full flex flex-col md:flex-row items-center md:flex-row-reverse gap-8" data-aos="fade-up">
+                                        <div class="w-full md:w-5/12 text-center md:text-left relative z-10">
+                                            <div class="inline-block px-3 py-1 rounded border-2 border-slate-900 bg-white font-mono text-xs font-bold text-slate-900 mb-3 shadow-[4px_4px_0px_rgba(0,0,0,0.2)] transform group-hover:-translate-y-1 transition-transform">
+                                                Jan 2023 – Dec 2023
+                                            </div>
+                                            <h3 class="text-2xl font-black text-slate-900 uppercase leading-none mb-2 group-hover:text-[#64748b] transition-colors" style="color: inherit;">Photographer & Journalist</h3>
+                                            <div class="text-sm font-bold uppercase tracking-widest text-slate-500">Scientiarum (Student Press Institution)</div>
+                                        </div>
+                                        <div class="hidden md:flex w-2/12 justify-center relative h-full min-h-[100px]">
+                                            <div class="absolute top-0 bottom-0 w-px bg-slate-300" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                            <div class="relative z-10 w-12 h-12 bg-white border-4 border-slate-900 flex items-center justify-center transform rotate-45 group-hover:rotate-0 transition-transform duration-500 shadow-lg">
+                                                <div class="w-4 h-4 bg-[#64748b]" style="background-color: #64748b;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="w-full md:w-5/12">
+                                            <div class="relative p-6 bg-white border-2 border-slate-900 shadow-[8px_8px_0px_rgba(0,0,0,0.1)] group-hover:shadow-[12px_12px_0px_#64748b40] transition-all duration-300 transform md:origin-right md:hover:-rotate-1">
+                                                <div class="absolute top-0 left-0 right-0 h-2 bg-[#64748b]" style="background-image: background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgICAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiM2NDc0OGIiIC8+CiAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSI3NSUiIGN5PSIxOCUiIHI9IjQ1IiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiAvPgogICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iNzklIiBjeT0iMTklIiByPSIxNSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiAvPgogICAgICAgICAgICAgICAgPHBhdGggZD0iTTAgMTAwIEwxMDAgMCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMiIgLz4KICAgICAgICAgICAgPC9zdmc+'); background-size: cover; filter: hue-rotate(5deg);; height: 8px;"></div>
+                                                <p class="text-slate-700 font-medium leading-relaxed mt-2">"Executed rigorous investigative reporting and professional visual storytelling to produce high-impact editorial journalism."</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="relative mb-16 md:mb-24 group w-full flex flex-col md:flex-row items-center  gap-8" data-aos="fade-up">
+                                        <div class="w-full md:w-5/12 text-center md:text-right relative z-10">
+                                            <div class="inline-block px-3 py-1 rounded border-2 border-slate-900 bg-white font-mono text-xs font-bold text-slate-900 mb-3 shadow-[4px_4px_0px_rgba(0,0,0,0.2)] transform group-hover:-translate-y-1 transition-transform">
+                                                MAR 2023 - NOV 2023
+                                            </div>
+                                            <h3 class="text-2xl font-black text-slate-900 uppercase leading-none mb-2 group-hover:text-[#64748b] transition-colors" style="color: inherit;">Chairperson – Fiskom Digital Talent 2023</h3>
+                                            <div class="text-sm font-bold uppercase tracking-widest text-slate-500">FISKOM UKSW</div>
+                                        </div>
+                                        <div class="hidden md:flex w-2/12 justify-center relative h-full min-h-[100px]">
+                                            <div class="absolute top-0 bottom-0 w-px bg-slate-300" style="background-image: linear-gradient(to bottom, #cbd5e1 50%, transparent 50%); background-size: 1px 12px;"></div>
+                                            <div class="relative z-10 w-12 h-12 bg-white border-4 border-slate-900 flex items-center justify-center transform rotate-45 group-hover:rotate-0 transition-transform duration-500 shadow-lg">
+                                                <div class="w-4 h-4 bg-[#64748b]" style="background-color: #64748b;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="w-full md:w-5/12">
+                                            <div class="relative p-6 bg-white border-2 border-slate-900 shadow-[8px_8px_0px_rgba(0,0,0,0.1)] group-hover:shadow-[12px_12px_0px_#64748b40] transition-all duration-300 transform md:origin-left md:hover:rotate-1">
+                                                <div class="absolute top-0 left-0 right-0 h-2 bg-[#64748b]" style="background-image: background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgICAgICAgICAgICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiM2NDc0OGIiIC8+CiAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIxMSUiIGN5PSIyOCUiIHI9IjMxIiBmaWxsPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMTUpIiAvPgogICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzIlIiBjeT0iMzMlIiByPSIyMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiAvPgogICAgICAgICAgICAgICAgPHBhdGggZD0iTTAgMTAwIEwxMDAgMCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMSkiIHN0cm9rZS13aWR0aD0iMiIgLz4KICAgICAgICAgICAgPC9zdmc+'); background-size: cover; filter: hue-rotate(-41deg);; height: 8px;"></div>
+                                                <p class="text-slate-700 font-medium leading-relaxed mt-2">"Led a 20-member cross-functional team, managing the project lifecycle from conceptualization to final execution"</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </section> 
+
+                             
+                            
+                            
+                                <section id="projects" class="py-32 bg-white border-t-2 border-slate-100">
+                                    <div class="container mx-auto px-6 max-w-7xl">
+                                        <div class="flex flex-col md:flex-row justify-between items-end mb-20 border-b-4 border-black pb-6">
+                                            <h2 class="text-5xl font-black text-slate-900 uppercase tracking-tighter">Selected<br>Works<span class="text-[#64748b]">.</span></h2>
+                                            <p class="text-slate-500 font-bold max-w-md text-right hidden md:block">A collection of problem-solving artifacts and digital craftsmanship.</p>
+                                        </div>
+                                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                                            
+                                    <div class="group relative " data-aos="fade-up" data-aos-delay="0">
+                                        <div class="bg-white border-2 border-slate-900 p-8 shadow-[8px_8px_0px_rgba(0,0,0,1)] hover:shadow-[4px_4px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 transition-all duration-200 h-full flex flex-col">
+                                            <div class="flex justify-between items-start mb-6">
+                                                <h3 class="text-2xl font-bold text-slate-900 leading-tight group-hover:text-[#64748b] transition-colors">Wisata Terapi Geothermal di Kaki Gunung Prau</h3>
+                                                <i data-lucide="arrow-up-right" class="w-6 h-6 text-slate-400 group-hover:text-black transition-colors"></i>
+                                            </div>
+                                            <p class="text-slate-600 mb-6 flex-grow border-l-2 border-slate-200 pl-4">Produced and directed commercial advertorial, transforming geothermal tourism into cinematic narrative.</p>
+                                            <div class="flex flex-wrap gap-2 mt-auto">
+                                                <!-- FIX: Menambahkan class hover untuk mengubah warna background dan text sesuai tema -->
+                                                <span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">Video Production</span><span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">Producer</span><span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">Director of Photography</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="group relative md:mt-16" data-aos="fade-up" data-aos-delay="100">
+                                        <div class="bg-white border-2 border-slate-900 p-8 shadow-[8px_8px_0px_rgba(0,0,0,1)] hover:shadow-[4px_4px_0px_rgba(0,0,0,1)] hover:translate-x-1 hover:translate-y-1 transition-all duration-200 h-full flex flex-col">
+                                            <div class="flex justify-between items-start mb-6">
+                                                <h3 class="text-2xl font-bold text-slate-900 leading-tight group-hover:text-[#64748b] transition-colors">Commercial Content for Crystalin and Bawaslu Salatiga</h3>
+                                                <i data-lucide="arrow-up-right" class="w-6 h-6 text-slate-400 group-hover:text-black transition-colors"></i>
+                                            </div>
+                                            <p class="text-slate-600 mb-6 flex-grow border-l-2 border-slate-200 pl-4">Architected commercial TVC visuals for high-profile institutional and corporate brand campaigns.</p>
+                                            <div class="flex flex-wrap gap-2 mt-auto">
+                                                <!-- FIX: Menambahkan class hover untuk mengubah warna background dan text sesuai tema -->
+                                                <span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">TVC Production</span><span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">DOP</span><span class="px-2 py-1 bg-slate-100 text-xs font-bold text-slate-700 border border-slate-200 transition-colors duration-300 hover:bg-[#64748b] hover:text-white hover:border-[#64748b]" style="--hover-bg:#64748b">Commercial Content</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                        </div>
+                                    </div>
+                                </section>
+                            
+                            
+                                <section id="skills" class="py-24 bg-slate-900 text-white overflow-hidden relative">
+                                    <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#64748b 1px, transparent 1px); background-size: 40px 40px;"></div>
+                                    <div class="container mx-auto px-6 max-w-5xl relative z-10 text-center">
+                                        <h2 class="text-4xl font-black mb-16 uppercase tracking-widest border-b border-slate-700 inline-block pb-4">Technical Arsenal</h2>
+                                        
+                                        <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+                                            <span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[2deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Digital Marketing</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-2deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">TVC Production (DOP)</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-3deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Social Media Management</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-2deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Content Strategy</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-2deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Corporate Communication</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[1deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Branding</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[0deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Public Speaking</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-1deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Canva</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-3deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Adobe Illustrator</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[1deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">Adobe Lightroom</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-3deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">DaVinci Resolve</span><span class="inline-block px-6 py-3 text-lg font-bold bg-white text-slate-900 border-4 border-transparent hover:border-[#64748b] transform rotate-[-3deg] hover:rotate-0 hover:scale-110 transition-all duration-300 shadow-[4px_4px_0px_#000]">CapCut</span>
+                                        </div>
+                                    </div>
+                                </section> 
+
+                            
+                        
+                    <style>
+                        @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+                        .animate-marquee { display: flex; white-space: nowrap; animation: marquee 20s linear infinite; }
+                        .animate-marquee:hover { animation-play-state: paused; }
+                    </style>
+                        <footer id="contact" class="bg-black text-white pt-24 pb-12 border-t-8 border-[#64748b] overflow-hidden relative" style="border-color: #64748b;">
+                            <!-- Background Marquee (Fixed Contrast) -->
+                            <div class="absolute top-1/3 left-0 w-full -translate-y-1/2 opacity-20 pointer-events-none">
+                                <div class="animate-marquee text-[12vw] font-black uppercase leading-none" style="color: transparent; -webkit-text-stroke: 2px #64748b;">
+                                    GET IN TOUCH &mdash; LET'S BUILD CHAOS &mdash; OPEN FOR WORK &mdash; GET IN TOUCH &mdash; LET'S BUILD CHAOS &mdash; OPEN FOR WORK &mdash; GET IN TOUCH &mdash; LET'S BUILD CHAOS &mdash; OPEN FOR WORK &mdash; GET IN TOUCH &mdash; LET'S BUILD CHAOS &mdash; OPEN FOR WORK &mdash; 
+                                </div>
+                            </div>
+
+                            <div class="container mx-auto px-6 relative z-10 text-center">
+                                <div class="inline-block bg-[#64748b] text-white px-4 py-2 font-black text-sm uppercase mb-8 transform -rotate-2 border-2 border-white shadow-[4px_4px_0px_#fff]">
+                                    Ready when you are
+                                </div>
+                                <h2 class="text-5xl md:text-7xl font-black uppercase mb-12 tracking-tighter leading-tight">
+                                    Let's Create <br><span style="color: #64748b; text-shadow: 2px 2px 0px #fff;">Something Wild.</span>
+                                </h2>
+                                <div class="flex flex-wrap justify-center gap-6 mb-20">
+                                    
+                        
+                        <a href="mailto:johnedwind.jr@gmail.com" class="flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all duration-300 transform hover:-translate-y-1 shadow-sm hover:shadow-lg border rounded-md border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0px_rgba(0,0,0,1)] bg-red-50 text-red-600 border-red-100 hover:bg-red-600 hover:text-white hover:border-red-600">
+                            <i data-lucide="mail" class="w-4 h-4"></i> <span>Email Me</span>
+                        </a>
+                        
+                        
+                        <a href="https://wa.me/6282165736253" target="_blank" class="flex items-center justify-center gap-3 w-full sm:w-auto px-8 py-3.5 rounded-xl font-bold text-xs uppercase tracking-widest transition-all duration-300 transform hover:-translate-y-1 shadow-sm hover:shadow-lg border rounded-md border-2 border-black shadow-[3px_3px_0px_rgba(0,0,0,1)] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0px_rgba(0,0,0,1)] bg-emerald-50 text-emerald-600 border-emerald-100 hover:bg-[#25D366] hover:text-white hover:border-[#25D366]">
+                            <i data-lucide="message-circle" class="w-4 h-4"></i> <span>WhatsApp</span>
+                        </a>
+
+                        
+
+                        
+                    
+                                </div>
+                                
+                                <div class="border-t-2 border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center text-xs font-mono uppercase tracking-widest text-gray-400">
+                                    <p class="mb-4 md:mb-0">&copy; 2026 John Edwind Junior</p>
+                                    <p>Created with <a href="https://www.instagram.com/get.cvpro/" target="_blank" style="color: #64748b; font-weight: bold; text-decoration: none;">@get.cvpro</a></p>
+                                </div>
+                            </div>
+                        </footer> 
+
+                            <!-- Scripts -->
+                            <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+                            <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+                            <!-- Lenis Smooth Scroll (Untuk efek scroll mewah ala Apple) -->
+                            <!--<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>-->
+                            
+                            <!-- Embed Scripts (TikTok & IG) -->
+                            <script async src="https://www.tiktok.com/embed.js"></script>
+                            <script async src="https://www.instagram.com/embed.js"></script>
+                            
+                            <!-- Shared Utils Script -->
+                            <script>
+                                
+                        // A. Fix Reload untuk Embed Instagram
+                        window.onload = function() {
+                            if(window.instgrm) {
+                                window.instgrm.Embeds.process();
+                            }
+                        };
+
+                        // B. Inisialisasi Ikon & Animasi Scroll
+                        if(typeof lucide !== 'undefined') lucide.createIcons();
+                        if(typeof AOS !== 'undefined') AOS.init({ duration: 800, once: true, offset: 50 });
+                        
+                        // C. Logika Menu Mobile Universal
+                        function toggleMobileMenu() {
+                            const menu = document.getElementById('mobile-menu');
+                            const btn = document.querySelector('.mobile-btn');
+                            if(menu) menu.classList.toggle('open');
+                            if(btn) btn.classList.toggle('open');
+                        }
+
+                        // D. Smooth Scroll Universal (Menangani klik link navigasi)
+                        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                            anchor.addEventListener('click', function (e) {
+                                const targetId = this.getAttribute('href');
+                                if(targetId === '#') return;
+
+                                // Tutup menu mobile jika terbuka
+                                const menu = document.getElementById('mobile-menu');
+                                const btn = document.querySelector('.mobile-btn');
+                                if (menu && menu.classList.contains('open')) {
+                                    menu.classList.remove('open');
+                                    if(btn) btn.classList.remove('open');
+                                }
+
+                                // Pengecekan Khusus Layout Split (Scroll pada Container, bukan Window)
+                                const splitMain = document.querySelector('main.overflow-y-auto');
+                                
+                                if (splitMain) {
+                                    e.preventDefault();
+                                    if (targetId === '#home') {
+                                        splitMain.scrollTo({ top: 0, behavior: 'smooth' });
+                                    } else {
+                                        const targetElement = document.querySelector(targetId);
+                                        if (targetElement) {
+                                            splitMain.scrollTo({
+                                                top: targetElement.offsetTop - 40,
+                                                behavior: "smooth"
+                                            });
+                                        }
+                                    }
+                                } else {
+                                    // Layout Standard/Bento/Lainnya (Scroll Window)
+                                    // Biarkan default browser atau paksa scroll ke atas jika #home
+                                    if (targetId === '#home') {
+                                        e.preventDefault();
+                                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                                    }
+                                }
+                            });
+                        });
+                    
+                            </script>
+
+                            <!-- Layout Specific Script (Modular) -->
+                            <script>
+                                
+                        // Helper untuk tombol panah galeri/media
+                        function scrollCarousel(id, direction) {
+                            const container = document.getElementById(id);
+                            if (container) {
+                                const scrollAmount = container.clientWidth * 0.8;
+                                container.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+                            }
+                        }
+
+                        // Standard Scroll Spy (Navbar Atas)
+                        function initStandardSpy() {
+                            // Ambil semua section yang punya ID
+                            const sections = document.querySelectorAll('section[id]');
+                            const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
+                            
+                            // Fungsi untuk update state
+                            const updateActiveState = () => {
+                                let current = '';
+                                const scrollPos = window.scrollY + 200; // Trigger offset (lebih responsif)
+
+                                sections.forEach(section => {
+                                    const sectionTop = section.offsetTop;
+                                    const sectionHeight = section.clientHeight;
+                                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                                        current = section.getAttribute('id');
+                                    }
+                                });
+                                
+                                // Fallback paksa ke 'home' jika di paling atas
+                                if (window.scrollY < 100) current = 'home';
+
+                                navLinks.forEach(link => {
+                                    // Bersihkan state lama
+                                    link.classList.remove('active');
+                                    link.style.color = ''; // Reset inline color
+                                    
+                                    const href = link.getAttribute('href');
+                                    
+                                    // Logika Cocokkan:
+                                    // 1. Link href="#about" cocok dengan current="about"
+                                    // 2. Link href="#" (khusus Home) cocok dengan current="home"
+                                    if ((href === '#' + current) || (current === 'home' && href === '#')) {
+                                        
+                                        // Tambahkan class active (untuk trigger CSS ::after underline)
+                                        link.classList.add('active');
+                                        
+                                        // Paksa warna aktif (penting untuk layout Broken/Typo yang punya style CSS spesifik)
+                                        link.style.setProperty('color', '#64748b', 'important');
+                                    }
+                                });
+                            };
+
+                            // Jalankan saat scroll dan saat load pertama kali
+                            window.addEventListener('scroll', updateActiveState);
+                            updateActiveState();
+                        }
+                        
+                        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initStandardSpy);
+                        else initStandardSpy();
+                    
+                            </script>
+                        </body>
+                        </html>
